@@ -1,0 +1,28 @@
+{
+  "title": "Gamow factor for D–D and p–D fusion with electron screening and centrifugal term (working draft v7)",
+  "upload_type": "software",
+  "description": "<p>Corrected Gamow-factor calculation for D–D and p–D fusion with electron screening U<sub>e</sub>(r) and centrifugal term: corrected script (deuteron mass, turning points), U<sub>0</sub>/σ scans, alternative screening potentials (constant, Gaussian, exponential, Yukawa, ion sphere), Fermi-velocity dynamic screening, and comparison with published screening energies (Ta, Pt, Co, Al).</p><p><b>Status: working draft.</b> No raw EXFOR cross-section data were fitted; comparisons use published U<sub>e</sub> values only. Two definitions of the enhancement (penetrability ratio f<sub>P</sub> and cross-section ratio f<sub>σ</sub>) are distinguished; Ta has three conflicting published values (309, 322, 340 eV).</p>",
+  "creators": [
+    {
+      "name": "Nour Kayad, Mohamed",
+      "affiliation": "Ministère de l'Éducation nationale et de la Formation professionnelle (MENFOP), République de Djibouti",
+      "orcid": "0009-0002-1443-7599"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Gamow factor",
+    "electron screening",
+    "nuclear fusion",
+    "d(d,p)t",
+    "deuterated metals"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Pr-Nour-kayad-Mohamed/kayad-gamow-screening",
+      "scheme": "url"
+    }
+  ]
+}

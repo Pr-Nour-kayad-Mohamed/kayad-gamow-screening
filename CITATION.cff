@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Gamow factor for D-D and p-D fusion with electron screening and centrifugal term (working draft)"
+version: "v7"
+authors:
+  - family-names: "Nour Kayad"
+    given-names: "Mohamed"
+    orcid: "https://orcid.org/0009-0002-1443-7599"
+    affiliation: "Ministère de l'Éducation nationale et de la Formation professionnelle (MENFOP), République de Djibouti"
+repository-code: "https://github.com/Pr-Nour-kayad-Mohamed/kayad-gamow-screening"
+license: MIT
+abstract: "Corrected Gamow-factor script (deuteron mass, turning points), U0/sigma scans, alternative screening potentials, Fermi-velocity dynamic screening, and comparison with published screening energies. Working draft; no raw EXFOR data fitted."
+keywords:
+  - Gamow factor
+  - electron screening
+  - nuclear fusion
+  - d(d,p)t
