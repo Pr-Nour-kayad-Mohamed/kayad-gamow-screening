@@ -1,5 +1,7 @@
 # kayad-gamow-screening
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908132.svg)](https://doi.org/10.5281/zenodo.24908132)
+
 Facteur de Gamow D–D et p–D avec écran électronique et terme centrifuge.
 *Gamow factor for D–D and p–D fusion with electron screening and centrifugal term.*
 
